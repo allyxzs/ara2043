@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340">
+<rect width="760" height="340" fill="#07090f"/>
+<text x="24" y="34" font-size="20" font-weight="bold" fill="#f3f6fb">ARA 2043 · Multi-Agent Coordination Lab — demo scores</text>
+<text x="24" y="72" font-size="15" fill="#e5ebf5">Planner-01</text><rect x="230" y="56" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="56" width="368" height="20" rx="6" fill="#c084fc"/><text x="682" y="72" font-size="15" font-weight="bold" fill="#c084fc">83.6</text>
+<text x="24" y="116" font-size="15" fill="#e5ebf5">Scout-02</text><rect x="230" y="100" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="100" width="316" height="20" rx="6" fill="#c084fc"/><text x="682" y="116" font-size="15" font-weight="bold" fill="#c084fc">71.8</text>
+<text x="24" y="160" font-size="15" fill="#e5ebf5">Builder-03</text><rect x="230" y="144" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="144" width="294" height="20" rx="6" fill="#c084fc"/><text x="682" y="160" font-size="15" font-weight="bold" fill="#c084fc">66.9</text>
+<text x="24" y="204" font-size="15" fill="#e5ebf5">Critic-04</text><rect x="230" y="188" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="188" width="345" height="20" rx="6" fill="#c084fc"/><text x="682" y="204" font-size="15" font-weight="bold" fill="#c084fc">78.4</text>
+<text x="24" y="248" font-size="15" fill="#e5ebf5">Runner-05</text><rect x="230" y="232" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="232" width="222" height="20" rx="6" fill="#c084fc"/><text x="682" y="248" font-size="15" font-weight="bold" fill="#c084fc">50.5</text>
+<text x="24" y="292" font-size="15" fill="#e5ebf5">Archivist-06</text><rect x="230" y="276" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="276" width="349" height="20" rx="6" fill="#c084fc"/><text x="682" y="292" font-size="15" font-weight="bold" fill="#c084fc">79.3</text>
+</svg>
