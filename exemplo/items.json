@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "name": "Planner-01",
+      "capability": 92,
+      "load": 38,
+      "reliability": 95,
+      "latency": 30
+    },
+    {
+      "name": "Scout-02",
+      "capability": 81,
+      "load": 57,
+      "reliability": 88,
+      "latency": 44
+    },
+    {
+      "name": "Builder-03",
+      "capability": 88,
+      "load": 74,
+      "reliability": 79,
+      "latency": 52
+    }
+  ]
+}
